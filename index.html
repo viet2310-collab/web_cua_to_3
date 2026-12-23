@@ -7,6 +7,70 @@
  <style>
  h1 {color:red;text-align:center}
  h2 {text-decoration:underline}
+ 
+#notices {
+    padding: 50px 8%;
+}
+
+.notice-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #193b68;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 10px 10px 0 0;
+}
+
+.notice-header h2 {
+    color: white;
+    margin: 0;
+    font-size: 23px;
+}
+
+.notice-icon {
+    font-size: 25px;
+}
+
+.notice-list {
+    background: white;
+    padding: 20px;
+    border-radius: 0 0 10px 10px;
+}
+
+.notice-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.notice-item:last-child {
+    border-bottom: none;
+}
+
+.new-label {
+    background: #e74c3c;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+
+.notice-content h3 {
+    color: #193b68;
+    margin-bottom: 8px;
+}
+
+.notice-content p {
+    margin-bottom: 8px;
+}
+
+.notice-content small {
+    color: #888;
+}
  </style>
 <body>
 <header>
@@ -35,9 +99,9 @@
             NĂM LỚP 10
  <ul>
 
-                <li>Thành tích học tập:</li>
+                <li>Thành tích học tập:Trong suốt 1 năm đầu tiên học tập và rèn luyện dưới mái trường THPT, tập thể lớp 12a9 đã không ngừng nỗ lực, phấn đấu và đạt được nhiều thành tích đáng tự hào. Các thành viên trong lớp tích cực thi đua học tập, giúp đỡ nhau cùng tiến bộ và đạt nhiều kết quả tốt trong các kỳ thi. Bên cạnh đó, lớp còn có 7 học sinh đạt danh hiệu học sinh giỏi, 2 học sinh xuất sắc. Đặc biệt, tập thể lớp luôn duy trì tinh thần đoàn kết, ý thức học tập tốt. Đây chính là những dấu ấn đáng nhớ, góp phần tạo nên một thanh xuân học trò đầy tự hào.</li>
 
-                <li>Thi đua của lớp: ...</li>
+                <li>Thi đua của lớp: Trong suốt năm học đầu tại mái trường THPT MĐA, tập thể lớp đã luôn tích cực tham gia các phong trào thi đua do nhà trường và Đoàn trường phát động. Với tinh thần đoàn kết, nhiệt huyết và trách nhiệm, lớp đã đạt được nhiều thành tích nổi bật trong các hoạt động như thi đua học tốt, văn nghệ, thể thao, vệ sinh lớp học và các phong trào tập thể. Đặc biệt, lớp đạt hạng nhất trong phong trào thể thao với môn nhảy bao bố giữa các chi đoàn, góp phần xây dựng môi trường học đường năng động, tích cực. Những thành tích ấy không chỉ là niềm tự hào mà còn là minh chứng cho sự cố gắng, gắn bó và tinh thần tập thể của tất cả thành viên trong lớp.</li>
 
             </ul>
             <div class="achievement-box">
@@ -45,9 +109,9 @@
             NĂM LỚP 11
 <ul>
 
-                <li>Thành tích học tập: ...</li>
+                <li>Thành tích học tập: Bước sang năm học lớp 11, tập thể lớp đã tiếp tục phát huy tinh thần hiếu học, đoàn kết và không ngừng nỗ lực trong học tập. Với sự cố gắng của từng thành viên cùng sự tận tình giảng dạy của các thầy cô, lớp đã đạt được nhiều kết quả đáng khích lệ trong các kỳ kiểm tra, kỳ thi giữa kỳ và cuối kỳ. tiếp tục có 2 bạn đạt thành tích học tập xuất sắc, 8 bạn giành danh hiệu học sinh giỏi và có sự tiến bộ rõ rệt qua từng học kỳ. Bên cạnh đó, các thành viên luôn chủ động giúp đỡ nhau trong học tập, cùng nhau vượt qua khó khăn và hướng đến những mục tiêu cao hơn. Tất cả đã góp phần tạo nên một năm học lớp 11 đầy cố gắng và đáng tự hào.</li>
 
-                <li>Thi đua của lớp: ...</li>
+                <li>Thi đua của lớp: tiếp nối những thành tích thi đua tích cực từ năm lớp 10 thì đến với năm lớp 11 lớp em đã dành được hai danh hiệu trong hai bộ môn thể thao là đá bóng với vị trí thứ hai và bộ môn bóng chuyền với chiếc huy chương đồng.Qua đó thể hiện được tinh thần đoàn kết của cả lớp.</li>
 
             </ul>
             <div class="achievement-box">
@@ -55,9 +119,9 @@
             NĂM LỚP 12
 <ul>
 
-                <li>Thành tích học tập: ...</li>
+                <li>Thành tích học tập: Bước vào năm học cuối cấp, tập thể lớp đã không ngừng nỗ lực, cố gắng và phát huy tinh thần hiếu học để đạt được những kết quả đáng khích lệ trong học kỳ I. Dù phải đối mặt với nhiều áp lực từ các kỳ kiểm tra, thi cử và quá trình ôn tập cho kỳ thi tốt nghiệp THPT sắp tới, các thành viên vẫn luôn chủ động trong học tập, tích cực trao đổi kiến thức và giúp đỡ nhau cùng tiến bộ. Nhiều bạn đã đạt được thành tích học tập tốt, duy trì danh hiệu học sinh giỏi và có sự tiến bộ rõ rệt qua từng môn học. Những kết quả đạt được trong học kỳ đầu tiên chính là thành quả của sự chăm chỉ, quyết tâm và tinh thần đoàn kết của cả tập thể. Đây cũng là động lực để lớp tiếp tục cố gắng, chinh phục những mục tiêu cao hơn trong học kỳ II và khép lại 3 năm thanh xuân dưới mái trường THPT bằng những thành tích thật đáng tự hào.</li>
 
-                <li>Thi đua của lớp: ...</li>
+                <li>Thi đua của lớp: Bước vào năm học cuối cấp, tập thể lớp vẫn luôn giữ vững tinh thần đoàn kết, nhiệt huyết và tích cực tham gia các phong trào thi đua do nhà trường phát động. Ngoài ra các bn vẫn ko quên tập trung cho việc học tập và ôn luyện cho kỳ thi tốt nghiệp THPT, các thành viên vẫn không quên đóng góp sức mình vào những hoạt động chung của tập thể.</li>
 
               </ul>
             <div class="achievement-box">
@@ -65,11 +129,47 @@
         </div>
     </section>
     <!-- PHẦN THÔNG BÁO -->
-    <section id="notices">
-        <h2>THÔNG BÁO CỦA LỚP</h2>
-        <div class="notice-container">
+    
+    
+<section id="notices">
+
+    <div class="notice-header">
+        <span class="notice-icon">📢</span>
+        <h2>THÔNG BÁO MỚI</h2>
+    </div>
+
+    <div class="notice-list">
+
+        <div class="notice-item">
+            <span class="new-label">NEW</span>
+            <div class="notice-content">
+                <h3>Tiêu đề thông báo 1</h3>
+                <p>Nội dung thông báo...</p>
+                <small>Ngày đăng: ...</small>
+            </div>
         </div>
-    </section>
+
+        <div class="notice-item">
+            <span class="new-label">NEW</span>
+            <div class="notice-content">
+                <h3>Tiêu đề thông báo 2</h3>
+                <p>Nội dung thông báo...</p>
+                <small>Ngày đăng: ...</small>
+            </div>
+        </div>
+
+        <div class="notice-item">
+            <div class="notice-content">
+                <h3>Tiêu đề thông báo 3</h3>
+                <p>Nội dung thông báo...</p>
+                <small>Ngày đăng: ...</small>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
      <hr>
     <footer>
     </footer>
